@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.williamscadenet.lumiere",
+      "sha256_cert_fingerprints": [
+        "38:97:43:C9:41:88:D8:14:E9:D8:35:17:89:65:01:0F:16:3C:07:69:25:CE:20:35:D1:88:8E:51:4A:FB:BA:F5"
+      ]
+    }
+  }
+]
